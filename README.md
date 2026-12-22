@@ -6,3 +6,4 @@ just a simple script, that simplifies some git workflows. Its really very simple
     - tgg c <commit_message>      | just commit with a message
     - tgg gh <user> <repo>        | clones a repo from github and cd's to its directory
     - tgg clone <url>             | clones a repo and cd's to its directory
+
