@@ -4,7 +4,7 @@ DefaultMessage="made something :D"
 
 cmd_upload() { # add, commit, push (adds all the changes, commits them and pushes to the remote)
     git add .
-    if [ -z "$2" ]; then # if the commit message is unset, just commit something.
+    if [ -z "$1" ]; then # if the commit message is unset, just commit something.
         git commit -m "$DefaultMessage"
     else
         git commit -m "$1"
