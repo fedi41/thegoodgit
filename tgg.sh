@@ -34,9 +34,8 @@ if [ -z "$1" ]; then
     echo "\"$DefaultMessage\""
     echo "COMMANDS:"
     echo "- tgg upload <commit_message> | adds all the changes, commits and pushes them."
-    echo "- tgg c <commit_message>      | just commit with a message"
     echo "- tgg gh <user> <repo>        | clones a repo from github and cd's to its directory"
-    echo "- tgg clone <url>             | clones a repo and cd's to its directory"
+    echo "- tgg get <url>             | clones a repo and cd's to its directory"
 
 else
     case "$1" in
