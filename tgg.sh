@@ -17,8 +17,12 @@ cmd_get() {
     cd "$repo/"
 }
 cmd_github_clone() {
-    if [ -z "$1" || -z "$2" ]; then
-        echo "please provide the username and the repo"
+    if [ -z "$1" ]; then
+        echo "please provide a username"
+        exit 1
+    fi
+    if [ -z "$2" ]; then
+        echo "please provide a repo name"
         exit 1
     fi
     git clone "https://github.com/$1/$2.git"
